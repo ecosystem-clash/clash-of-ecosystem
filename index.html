@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Landing page presentasi produk pembelajaran Class Of Ecosystem" />
+  <title>Class Of Ecosystem | Belajar Ekosistem Jadi Seru</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header class="site-header" id="beranda">
+    <nav class="navbar container">
+      <a href="#beranda" class="brand" aria-label="Kembali ke beranda">
+        <span class="brand__badge">COE</span>
+        <span class="brand__text">
+          <strong>Class Of Ecosystem</strong>
+          <small>Belajar Ekosistem Jadi Seru</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="navMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <a href="#beranda" class="nav-link">Hero</a>
+        <a href="#masalah" class="nav-link">Masalah</a>
+        <a href="#solusi" class="nav-link">Solusi</a>
+        <a href="#fitur" class="nav-link">Fitur</a>
+        <a href="#akses" class="nav-link">Akses</a>
+        <a href="#tim" class="nav-link">Tim</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <p class="section-label">Project Mahasiswa • Media Pembelajaran Interaktif</p>
+          <h1 id="hero-title">Class Of Ecosystem</h1>
+          <p class="hero__tagline">Belajar Ekosistem Jadi Seru, Main Sambil Paham!</p>
+          <p class="hero__desc">
+            <strong>Clash of Ecosystem</strong> adalah aplikasi permainan edukatif berbasis Android yang dirancang untuk membantu siswa SMP/MTs memahami konsep ekosistem yang interaktif dan menyenangkan. Melalui kombinasi materi, tantangan permainan, kuis, serta sistem level dan skor, siswa dapat belajar tentang rantai makanan, interaksi makhluk hidup, dan keseimbangan lingkungan secara lebih mudah dan menarik. Aplikasi ini mendorong siswa untuk belajar aktif sekaligus meningkatkan minat dan pemahaman mereka terhadap materi IPA.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#akses" class="btn btn--primary">Lihat Demo</a>
+            <a href="#solusi" class="btn btn--secondary">Pelajari Solusi</a>
+          </div>
+
+          <ul class="hero__highlights" aria-label="Sorotan utama">
+            <li>Interaktif</li>
+            <li>Edukatif</li>
+            <li>Responsive</li>
+          </ul>
+        </div>
+
+        <div class="hero__media reveal">
+          <a href="https://imgbb.com/" target="_blank" rel="noopener noreferrer" class="media-card">
+            <img
+              src="https://i.ibb.co.com/3YCBdXJd/hero-icon.png"
+              alt="Tampilan Icon hero"
+              class="media-card__img"
+              loading="lazy"
+            />
+          </a>
+          <p class="media-card__caption">Tampilan icon hero sebagai representasi aplikasi.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Masalah Section -->
+    <section class="section section--alt" id="masalah" aria-labelledby="masalah-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-label">Permasalahan</p>
+          <h2 id="masalah-title">Inovasi Pembelajaran Ekosistem Berbasis Game untuk Meningkatkan Pemahaman dan Minat Belajar Siswa</h2>
+          <p>
+            Pembelajaran materi ekosistem di sekolah saat ini masih didominasi oleh metode konvensional seperti ceramah dan penggunaan buku teks, yang cenderung kurang mampu menggambarkan kompleksitas hubungan dalam ekosistem secara menarik dan mudah dipahami oleh siswa. Akibatnya, konsep-konsep penting seperti rantai makanan, jaring-jaring makanan, aliran energi, serta interaksi antar makhluk hidup seringkali terasa abstrak dan sulit divisualisasikan. Selain itu, keterbatasan media pembelajaran interaktif dan minimnya pemanfaatan pendekatan berbasis permainan (game-based learning) membuat keterlibatan serta motivasi belajar siswa masih rendah. Kondisi ini menunjukkan perlunya inovasi media pembelajaran yang lebih interaktif, kontekstual, dan mendukung pembelajaran mandiri agar pemahaman siswa terhadap materi ekosistem dapat meningkat secara optimal.
+          </p>
+        </div>
+
+        <div class="card-grid card-grid--3">
+          <article class="info-card reveal">
+            <h3>Masalah 1</h3>
+            <p>Bagaimana merancang dan mengembangkan media pembelajaran berbasis permainan edukatif Clash of Ecosystem pada materi ekosistem untuk siswa kelas VII SMP/MTs?</p>
+          </article>
+
+          <article class="info-card reveal">
+            <h3>Masalah 2</h3>
+            <p>Bagaimana menyajikan materi ekosistem, seperti rantai makanan, interaksi antar makhluk hidup, dan keseimbangan ekosistem, ke dalam bentuk permainan edukatif yang interaktif dan menarik bagi siswa?</p>
+          </article>
+
+          <article class="info-card reveal">
+            <h3>Masalah 3</h3>
+            <p>Bagaimana penggunaan media pembelajaran Clash of Ecosystem dapat membantu siswa dalam memahami konsep ekosistem pada pembelajaran IPA?</p>
+          </article>
+        </div>
+
+        <div class="target-box reveal">
+          <h3>Target Pengguna</h3>
+          <p><strong>Siswa SMP/MTs Kelas VII.</strong> Fokus utama aplikasi ini adalah remaja berusia 12–14 tahun yang sedang menempuh mata pelajaran IPA, khususnya pada materi Ekosistem.</p>
+          <p><strong>Pengguna sekunder:</strong> Guru Mata Pelajaran IPA yang mencari media instruksional inovatif untuk mengatasi keterbatasan metode ceramah di kelas.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Solusi Section -->
+    <section class="section" id="solusi" aria-labelledby="solusi-title">
+      <div class="container solution-layout">
+        <div class="solution-content reveal">
+          <p class="section-label">Solusi / Tentang Produk</p>
+          <h2 id="solusi-title">Pengembangan Aplikasi Game-Based Learning "Clash of Ecosystem" sebagai Media Pembelajaran Interaktif Materi Ekosistem</h2>
+
+          <div class="content-stack">
+            <p>
+              Solusi yang ditawarkan untuk mengatasi permasalahan dalam pembelajaran materi ekosistem adalah dengan mengembangkan aplikasi pembelajaran berbasis permainan (game-based learning) bernama <strong>Clash of Ecosystem</strong>. Aplikasi ini dirancang untuk menghadirkan pengalaman belajar yang lebih interaktif, menarik, dan mudah dipahami oleh siswa, khususnya pada materi yang bersifat abstrak seperti rantai makanan, jaring-jaring makanan, aliran energi, dan interaksi antar makhluk hidup.
+            </p>
+
+            <p>
+              Melalui fitur-fitur seperti penyajian materi yang ringkas, permainan interaktif rantai makanan, kuis evaluasi, serta sistem poin dan level, siswa tidak hanya menerima informasi secara pasif, tetapi juga terlibat aktif dalam proses pembelajaran. Pendekatan ini diharapkan mampu meningkatkan motivasi belajar, memperkuat pemahaman konseptual, serta membantu siswa memvisualisasikan hubungan kompleks dalam ekosistem secara lebih konkret.
+            </p>
+
+            <p>
+              Selain itu, aplikasi berbasis Android ini memungkinkan siswa untuk belajar secara mandiri di luar kelas, sehingga keterbatasan waktu dan media pembelajaran di sekolah dapat diatasi. Implementasi aplikasi ini juga dapat menjadi inovasi dalam pembelajaran IPA, dengan mengintegrasikan teknologi digital yang relevan dengan perkembangan zaman.
+            </p>
+
+            <p>
+              Sebagai langkah lanjutan, aplikasi <strong>Clash of Ecosystem</strong> perlu diuji coba dalam kegiatan pembelajaran untuk mengetahui efektivitasnya. Hasil evaluasi tersebut dapat digunakan untuk melakukan penyempurnaan desain aplikasi serta pengembangan lebih lanjut, baik dari segi fitur maupun cakupan materi, sehingga dapat memberikan kontribusi yang lebih luas dalam dunia pendidikan.
+            </p>
+          </div>
+
+          <div class="benefit-list">
+            <div class="benefit-item">Membantu siswa memahami materi ekologi dan pelestarian lingkungan dengan cara yang lebih menarik dan interaktif.</div>
+            <div class="benefit-item">Menjadi media pembelajaran alternatif dalam menyampaikan materi IPA khususnya pada topik ekologi dan pelestarian lingkungan.</div>
+            <div class="benefit-item">Membantu menciptakan proses pembelajaran yang lebih efektif, kreatif, dan menarik bagi siswa.</div>
+          </div>
+        </div>
+
+        <div class="solution-media reveal">
+          <a href="https://imgbb.com/" target="_blank" rel="noopener noreferrer" class="media-card media-card--tall">
+            <img
+              src="https://i.ibb.co.com/JwyPFDJd/solusi.png"
+              alt="GAMBAR SOLUSI"
+              class="media-card__img"
+              loading="lazy"
+            />
+          </a>
+          <p class="media-card__caption">Gambar solusi / screenshot tampilan aplikasi.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fitur Section -->
+    <section class="section section--alt" id="fitur" aria-labelledby="fitur-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-label">Fitur Utama</p>
+          <h2 id="fitur-title">Clash Of Ecosystem Feature</h2>
+          <p>Fitur-fitur interaktif dan menarik.</p>
+        </div>
+
+        <div class="card-grid card-grid--5">
+          <article class="feature-card reveal">
+            <div class="feature-card__icon">01</div>
+            <h3>Materi Ekosistem</h3>
+            <p>Berisi penjelasan singkat tentang konsep ekosistem, seperti rantai makanan, interaksi makhluk hidup, dan keseimbangan lingkungan.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-card__icon">02</div>
+            <h3>Game Rantai Makanan</h3>
+            <p>Permainan menyusun urutan rantai makanan dari produsen hingga konsumen secara benar.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-card__icon">03</div>
+            <h3>Mini Challenge Clash</h3>
+            <p>Kumpulan soal pilihan ganda dan tantangan singkat untuk menguji pemahaman siswa tentang materi ekosistem.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-card__icon">04</div>
+            <h3>Poin Level</h3>
+            <p>Sistem poin yang diperoleh siswa setelah menyelesaikan permainan atau kuis, yang akan meningkatkan level pemain.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-card__icon">05</div>
+            <h3>Progres Belajar</h3>
+            <p>Fitur yang menampilkan perkembangan belajar siswa, seperti skor permainan dan materi yang telah diselesaikan.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Akses Demo Section -->
+    <section class="section" id="akses" aria-labelledby="akses-title">
+      <div class="container">
+        <div class="demo-box reveal">
+          <div class="demo-box__content">
+            <p class="section-label">Akses Produk / Demo</p>
+            <h2 id="akses-title">Demo</h2>
+            <p>Demonation Website</p>
+          </div>
+
+          <div class="demo-box__actions">
+            <a href="belajar.html" class="btn btn--primary btn--large">Buka Demo</a>
+            <a href="#" class="btn btn--secondary btn--large">Lihat Demo</a>
+          </div>
+        </div>
+
+        <div class="demo-note reveal">
+          <p><strong>Catatan:</strong> Tombol akses dibuat menonjol agar mudah ditemukan dan dapat diarahkan ke file HTML lain, file APK, atau halaman demo sesuai kebutuhan proyek.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tim Section -->
+    <section class="section section--alt" id="tim" aria-labelledby="tim-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-label">Tim Pengembang</p>
+          <h2 id="tim-title">Tim Pengembang Aplikasi Clash Of Ecoystem</h2>
+          <p>
+            Tim pengembang Clash of Ecosystem merupakan kelompok kolaboratif yang terdiri dari individu-individu dengan latar belakang pendidikan dan keahlian yang saling melengkapi, khususnya di bidang pendidikan, teknologi, dan pengembangan media pembelajaran. Tim ini memiliki komitmen untuk menciptakan inovasi pembelajaran yang relevan dengan kebutuhan siswa di era digital, khususnya dalam meningkatkan kualitas pembelajaran Ilmu Pengetahuan Alam (IPA) di tingkat SMP/MTs.
+          </p>
+          <p>
+            Dalam proses pengembangannya, tim berperan aktif mulai dari tahap perencanaan konsep, perancangan konten materi, desain permainan, hingga evaluasi media pembelajaran. Anggota tim yang memiliki latar belakang pendidikan bertugas memastikan kesesuaian materi dengan kurikulum dan karakteristik peserta didik, sementara anggota dengan keahlian teknologi dan desain berfokus pada pengembangan aplikasi, tampilan visual, serta mekanisme permainan yang interaktif dan menarik.
+          </p>
+        </div>
+
+        <div class="team-grid">
+          <article class="team-card reveal">
+            <a href="https://ibb.co.com/HTnK86M1" target="_blank" rel="noopener noreferrer" class="team-card__photo">
+              <img src="https://i.ibb.co.com/gZzrKNXH/foto-brayy.jpg" alt="foto brayen" loading="lazy" />
+            </a>
+            <h3>Brayen Wanda</h3>
+            <p>Pengembang Aplikasi</p>
+          </article>
+
+          <article class="team-card reveal">
+            <a href="https://ibb.co.com/23zvc0c5" target="_blank" rel="noopener noreferrer" class="team-card__photo">
+              <img src="https://i.ibb.co.com/VYFgM0M3/foto-martin.jpg" alt="foto rakha" loading="lazy" />
+            </a>
+            <h3>Rakha Sepniano</h3>
+            <p>Pengembang Aplikasi</p>
+          </article>
+
+          <article class="team-card reveal">
+            <a href="https://ibb.co.com/yFtXxq8K" target="_blank" rel="noopener noreferrer" class="team-card__photo">
+              <img src="https://i.ibb.co.com/v4pHMkJf/foto-fahim.jpg" alt="foto fahim" loading="lazy" />
+            </a>
+            <h3>Fahim Muntaha Ilma</h3>
+            <p>Design Aplikasi</p>
+          </article>
+
+          <article class="team-card reveal">
+            <a href="https://ibb.co.com/Tq4SVz5z" target="_blank" rel="noopener noreferrer" class="team-card__photo">
+              <img src="https://i.ibb.co.com/Nn9P8wzw/foto-riski.jpg" alt="foto rizky" loading="lazy" />
+            </a>
+            <h3>Rizky aldi saputra</h3>
+            <p>Design Aplikasi</p>
+          </article>
+
+          <article class="team-card reveal">
+            <a href="https://ibb.co.com/tTC6ck1p" target="_blank" rel="noopener noreferrer" class="team-card__photo">
+              <img src="https://i.ibb.co.com/rRyhMTX2/foto-andin.jpg" alt="foto andiniarti" loading="lazy" />
+            </a>
+            <h3>Andiniarti</h3>
+            <p>Content Developer</p>
+          </article>
+
+          <article class="team-card reveal">
+            <a href="https://ibb.co.com/fVQ7p0bh" target="_blank" rel="noopener noreferrer" class="team-card__photo">
+              <img src="https://i.ibb.co.com/nqRSckTH/foto-isnaini.jpg" alt="foto isnaini" loading="lazy" />
+            </a>
+            <h3>Isnaini Noor Azizah</h3>
+            <p>Content Developer</p>
+          </article>
+
+          <article class="team-card reveal">
+            <a href="https://ibb.co.com/0p4rwYWF" target="_blank" rel="noopener noreferrer" class="team-card__photo">
+              <img src="https://i.ibb.co.com/Xf0twFd3/foto-kesa.jpg" alt="foto keisya" loading="lazy" />
+            </a>
+            <h3>Keisya Yazna fiersahira</h3>
+            <p>Content Developer</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <h2>Clash Of Ecoystem Kelompok 3</h2>
+        <p>Program Studi Pendidikan Agama Islam -- Universitas Muhammadiyah Yogyakarta</p>
+        <p>Tahun 2026-2027</p>
+      </div>
+      <p class="footer__note">
+        Dikembangkan dalam Mata Kuliah Pengembangan Aplikasi Pembelajaran sebagai media pembelajaran Ilmu pengetahuan Alam berbasis digital.
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
